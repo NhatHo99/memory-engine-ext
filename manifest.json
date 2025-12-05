@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Memory Engine Helper",
+  "version": "0.2.0",
+  "description": "Lưu và inject memory từ Memory Engine vào ChatGPT.",
+  "permissions": [],
+  "host_permissions": [
+    "https://chat.openai.com/*",
+    "https://chatgpt.com/*",
+    "https://f397aef53357.ngrok-free.app/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://chat.openai.com/*",
+        "https://chatgpt.com/*"
+      ],
+      "js": ["content-script.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
